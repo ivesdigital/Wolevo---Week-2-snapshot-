@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Wolevo — Week 2 Research Snapshot | Ives Digital Services</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f0f7ee;color:#0a3307;}
+/* WOLEVO BRAND */
+:root{--green:#00FF85;--black:#0a3307;--dark:#0a3307;--grey:#444;--lgrey:#F0F7EE;--mid:#888;--red:#C0392B;--white:#fff;}
+
+/* TOP BAR */
+.top-bar{height:6px;background:var(--green);width:100%;}
+
+/* COVER */
+.cover{background:var(--black);color:var(--white);padding:56px 60px 48px;}
+.cover-eyebrow{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--green);text-transform:uppercase;margin-bottom:12px;}
+.cover-title{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;}
+.cover-meta{font-size:12px;color:#557a3a;margin-bottom:20px;}
+.cover-divider{height:1px;background:var(--green);margin-bottom:18px;}
+.cover-intro{font-size:13px;color:#8db882;line-height:1.7;max-width:640px;}
+
+/* STATS STRIP */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);background:var(--lgrey);border-bottom:1px solid #e8e8e8;}
+.stat{text-align:center;padding:18px 8px;border-right:1px solid #c8e6c0;}
+.stat:last-child{border-right:none;}
+.stat-val{font-size:22px;font-weight:700;color:var(--dark);margin-bottom:4px;}
+.stat-lab{font-size:10px;color:var(--mid);line-height:1.4;}
+
+/* MAIN CONTENT */
+.content{max-width:860px;margin:0 auto;padding:40px 32px;}
+
+/* SECTIONS */
+.section{margin-bottom:40px;}
+.section-title{font-size:18px;font-weight:700;color:var(--dark);margin-bottom:6px;}
+.green-rule{height:2px;background:var(--green);width:44px;margin-bottom:14px;}
+.section-intro{font-size:13px;color:var(--grey);line-height:1.7;margin-bottom:18px;}
+
+/* FINDINGS */
+.finding{display:grid;grid-template-columns:44px 1fr;gap:0;padding:14px 0;border-bottom:1px solid #c8e6c0;}
+.finding:last-child{border-bottom:none;}
+.finding-num{font-size:26px;font-weight:700;color:var(--dark);padding-top:2px;}
+.finding-content{}
+.finding-headline{font-size:13px;font-weight:600;color:var(--dark);margin-bottom:5px;}
+.finding-body{font-size:12px;color:var(--grey);line-height:1.7;}
+
+/* SEGMENTS TABLE */
+.seg-table{width:100%;border-collapse:collapse;border:1px solid #c8e6c0;}
+.seg-table thead th{background:var(--black);color:var(--white);font-size:9px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:10px 10px;text-align:left;}
+.seg-table tbody tr:nth-child(odd){background:var(--white);}
+.seg-table tbody tr:nth-child(even){background:var(--lgrey);}
+.seg-table td{padding:12px 10px;vertical-align:top;font-size:12px;color:var(--grey);border-bottom:1px solid #c8e6c0;}
+.seg-label{font-size:8px;font-weight:700;letter-spacing:.06em;color:var(--mid);text-transform:uppercase;margin-bottom:3px;}
+.seg-name{font-size:12px;font-weight:600;color:var(--dark);}
+.seg-aov{font-size:12px;font-weight:600;color:var(--dark);}
+.seg-role{font-size:12px;font-weight:700;color:var(--dark);}
+.priority-strip{display:flex;align-items:center;gap:0;background:var(--lgrey);border:1px solid #c8e6c0;border-top:none;padding:10px 12px;font-size:11px;}
+.prio-label{font-size:9px;font-weight:700;letter-spacing:.05em;color:var(--mid);text-transform:uppercase;margin-right:16px;flex-shrink:0;}
+.prio-items{display:flex;gap:20px;flex-wrap:wrap;}
+.prio-item{color:var(--grey);}
+
+/* NEXT STEPS */
+.next-grid{display:grid;gap:0;}
+.next-item{display:grid;grid-template-columns:36px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #c8e6c0;}
+.next-item:last-child{border-bottom:none;}
+.next-num{font-size:22px;font-weight:700;color:var(--green);}
+.next-head{font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--dark);text-transform:uppercase;margin-bottom:4px;}
+.next-body{font-size:12px;color:var(--grey);line-height:1.65;}
+
+/* ACTIONS */
+
+/* CLOSING */
+.closing{background:var(--black);padding:28px 32px;border-radius:8px;margin-top:16px;}
+.closing-head{font-size:12px;font-weight:700;color:var(--white);margin-bottom:10px;}
+.closing-body{font-size:12px;color:#8db882;line-height:1.75;margin-bottom:12px;}
+.closing-sig{font-size:11px;color:#666;}
+
+/* FOOTER */
+.footer{background:var(--lgrey);border-top:1px solid #c8e6c0;padding:14px 32px;font-size:10px;color:var(--mid);text-align:center;margin-top:40px;}
+
+/* WOLEVO LOGO TEXT */
+.logo{font-size:18px;font-weight:800;letter-spacing:-.02em;color:var(--green);margin-bottom:4px;}
+.logo span{color:var(--white);}
+
+@media(max-width:600px){
+.stats{grid-template-columns:repeat(2,1fr);}
+.cover{padding:32px 20px;}
+.content{padding:24px 16px;}
+.seg-table thead th:nth-child(3),.seg-table td:nth-child(3){display:none;}
+}
+</style>
+</head>
+<body>
+<div class="top-bar"></div>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="logo">w<span>o</span>levo</div>
+  <div style="height:20px"></div>
+  <div class="cover-eyebrow">Week 2 — Research Snapshot</div>
+  <div class="cover-title">Understanding Your<br>Customer Universe</div>
+  <div class="cover-meta">Wolevo Ltd &nbsp;×&nbsp; Ives Digital Services &nbsp;|&nbsp; 15 May 2026 &nbsp;|&nbsp; Confidential</div>
+  <div class="cover-divider"></div>
+  <div class="cover-intro">This snapshot summarises the research and strategic intelligence completed in Week 2 of the Ives Digital engagement. It is designed to give you a clear picture of where the work is heading — and what decisions we need from you next.</div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat"><div class="stat-val">4</div><div class="stat-lab">Segments<br>profiled</div></div>
+  <div class="stat"><div class="stat-val">4</div><div class="stat-lab">Buyer personas<br>built</div></div>
+  <div class="stat"><div class="stat-val">24+</div><div class="stat-lab">Competitors<br>analysed</div></div>
+  <div class="stat"><div class="stat-val">$1.66B</div><div class="stat-lab">TAM<br>identified</div></div>
+  <div class="stat"><div class="stat-val">$8.33M</div><div class="stat-lab">Year 1 base<br>case GMV</div></div>
+</div>
+
+<div class="content">
+
+  <!-- WHAT THIS WEEK WAS ABOUT -->
+  <div class="section">
+    <div class="section-title">What This Week Was About</div>
+    <div class="green-rule"></div>
+    <div class="section-intro">Week 2 was about building the intelligence foundation that every campaign, content piece, and product decision will be built on. Before Ives Digital writes a single ad or recommends a single channel, we need to know — with precision — who Wolevo is for, where they are, what they want, what has failed them before, and what will convert and retain them. That foundation is now complete for Nigeria's Year 1 target market.</div>
+  </div>
+
+  <!-- FINDINGS -->
+  <div class="section">
+    <div class="section-title">5 Things We Now Know About Your Market</div>
+    <div class="green-rule" style="width:66px"></div>
+
+    <div class="finding">
+      <div class="finding-num">1</div>
+      <div class="finding-content">
+        <div class="finding-headline">Your most immediate competitor has a physical office in Ikeja</div>
+        <div class="finding-body">FlyMyMall operates a concierge model almost identical to Wolevo's — accepts Naira, targets the same Nigerian urban buyer, and has a walk-in office in Ikeja, Lagos. Of 24 competitors analysed across four tiers, FlyMyMall represents the single most urgent competitive threat. The window to establish Wolevo as the category leader is open — but it is time-sensitive.</div>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-num">2</div>
+      <div class="finding-content">
+        <div class="finding-headline">40,000+ proven buyers are stranded and actively searching for an alternative</div>
+        <div class="finding-body">Heroshe — one of Nigeria's largest cross-border platforms — collapsed this year, leaving over 40,000 customers with frozen balances and no platform to switch to. These are not potential customers who need educating about cross-border shopping. They are proven, high-intent buyers actively looking for a replacement right now. This is Wolevo's highest-priority Year 1 acquisition opportunity and it is time-sensitive.</div>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-num">3</div>
+      <div class="finding-content">
+        <div class="finding-headline">3 million Nigerians are already doing what Wolevo does — just informally</div>
+        <div class="finding-body">Nigeria's informal Instagram personal shopper market serves approximately 3 million active buyers. The average shopper charges 30–45% more than Wolevo's fee structure. Most users have been burned at least once — wrong size, late delivery, no refund, no accountability. Wolevo is not creating a new behaviour. It is formalising and dramatically improving one that already exists at massive scale.</div>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-num">4</div>
+      <div class="finding-content">
+        <div class="finding-headline">The addressable market is $332M and growing at 29% annually</div>
+        <div class="finding-body">Nigeria's total cross-border e-commerce market is valued at $1.66B (2024) growing at 29.3% annually — reaching a projected $6.09B by 2029. Wolevo's Year 1 serviceable market is $332M. A conservative 0.5% capture = $2.1M GMV. The base case, which assumes normal execution and Heroshe customer conversion, is $8.33M GMV across approximately 14,600 customers.</div>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-num">5</div>
+      <div class="finding-content">
+        <div class="finding-headline">University campuses are your lowest-cost, highest-viral acquisition channel</div>
+        <div class="finding-body">Over 2 million active university students in Lagos, Abuja, and Ibadan match the Wolevo profile — brand-aware, digitally native, and already coordinating informal group buys. Target customer acquisition cost is below NGN 5,000. One converted student in a 500-person hall creates 50–200 organic impressions within 24 hours via WhatsApp and TikTok. A 5-campus ambassador programme is the recommended Month 2 entry point.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEGMENTS -->
+  <div class="section">
+    <div class="section-title">The Four People Wolevo Is Built For</div>
+    <div class="green-rule" style="width:52px"></div>
+    <div class="section-intro">Four distinct customer segments have been profiled across eight dimensions — demographics, geography, psychographics, behaviour, engagement, media, benefits, pain points, and buyer's journey. Each has a named persona with a full profile and a specific Year 1 strategic role.</div>
+
+    <table class="seg-table">
+      <thead>
+        <tr>
+          <th style="width:22%">Segment</th>
+          <th style="width:38%">Who they are</th>
+          <th style="width:12%">Avg order value</th>
+          <th style="width:14%">Year 1 role</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><div class="seg-label">S1</div><div class="seg-name">Adaeze, 27<br>Lekki Phase 1, Lagos<br>Marketing Executive</div></td>
+          <td>Urban Nigerian woman, 22–34. Currently uses Instagram personal shoppers. Has been burned at least once. Fashion and beauty primary categories. NGN 250K–600K income.</td>
+          <td><div class="seg-aov">$75–$150</div></td>
+          <td><div class="seg-role">Volume Driver</div><div style="font-size:11px;color:#557a3a;margin-top:3px;">3–5 orders/yr<br>CLV: $900</div></td>
+        </tr>
+        <tr>
+          <td><div class="seg-label">S2</div><div class="seg-name">Emeka, 32<br>Ikeja GRA, Lagos<br>Software Engineer</div></td>
+          <td>Urban professional, 26–40. Former Heroshe customer, balance frozen. Wants authentic US electronics at US retail price. Analytical, research-driven buyer. NGN 500K–1.5M income.</td>
+          <td><div class="seg-aov">$250–$500</div></td>
+          <td><div class="seg-role">Revenue Driver</div><div style="font-size:11px;color:#557a3a;margin-top:3px;">2–4 orders/yr<br>CLV: $1,800</div></td>
+        </tr>
+        <tr>
+          <td><div class="seg-label">S3</div><div class="seg-name">Bola, 35<br>Houston TX, USA<br>Registered Nurse</div></td>
+          <td>Nigerian professional abroad, 28–45. Currently the family's unofficial courier — packs 50kg every Nigeria visit. Needs reliable, tracked doorstep delivery to Lagos. USD income.</td>
+          <td><div class="seg-aov">$150–$600</div></td>
+          <td><div class="seg-role">Loyalty Driver</div><div style="font-size:11px;color:#557a3a;margin-top:3px;">4–10 orders/yr<br>CLV: $2,000</div></td>
+        </tr>
+        <tr>
+          <td><div class="seg-label">S4</div><div class="seg-name">Tunde, 20<br>UNILAG, Lagos<br>Undergraduate</div></td>
+          <td>Campus-based student, 18–26. TikTok-native. Sees US brands online and cannot access them locally. Coordinates group buys. Also a potential campus reseller — dual opportunity.</td>
+          <td><div class="seg-aov">$40–$150</div></td>
+          <td><div class="seg-role">Growth Driver</div><div style="font-size:11px;color:#557a3a;margin-top:3px;">3–8 orders/yr<br>Viral engine</div></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="priority-strip">
+      <div class="prio-label">Year 1 Priority:</div>
+      <div class="prio-items">
+        <span class="prio-item"><b>1st</b> — Tech Buyer (Revenue)</span>
+        <span class="prio-item"><b>2nd</b> — Instagram Shopper (Volume)</span>
+        <span class="prio-item"><b>3rd</b> — Diaspora Connector (Loyalty)</span>
+        <span class="prio-item"><b>4th</b> — University Student (Growth)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NEXT STEPS -->
+  <div class="section">
+    <div class="section-title">What Comes Next — Week 3</div>
+    <div class="green-rule" style="width:40px"></div>
+    <div class="section-intro">With the intelligence foundation complete, Week 3 shifts from research into strategy and execution planning. Three work streams begin immediately.</div>
+
+    <div class="next-grid">
+      <div class="next-item">
+        <div class="next-num">01</div>
+        <div>
+          <div class="next-head">Positioning</div>
+          <div class="next-body">Defining Wolevo's brand voice, value proposition, and messaging framework for each of the four segments. Includes the core tagline, segment-specific copy, and tone guide that all content will follow.</div>
+        </div>
+      </div>
+      <div class="next-item">
+        <div class="next-num">02</div>
+        <div>
+          <div class="next-head">Channel Strategy</div>
+          <div class="next-body">Building the Year 1 channel plan — which platforms to activate, in what sequence, with what budget allocation. Informed directly by the segment media profiles built this week.</div>
+        </div>
+      </div>
+      <div class="next-item">
+        <div class="next-num">03</div>
+        <div>
+          <div class="next-head">Campaign Brief</div>
+          <div class="next-body">Preparing the Month 1 campaign brief for the two priority segments — the Tech Buyer and the Instagram Shopper. Includes creative direction, ad formats, and targeting parameters ready for execution.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <div class="closing">
+    <div class="closing-head">A note from Seyi</div>
+    <div class="closing-body">Week 2 has produced more intelligence than most brands gather in an entire quarter. The research is deep, it is Nigeria-specific, and it is directly actionable. We know who your customers are, where to find them, what has failed them before, and exactly what message will move them. Week 3 is where that intelligence becomes strategy. We are ready.</div>
+    <div class="closing-sig">Seyi Boya &nbsp;|&nbsp; Founder and CEO, Ives Digital Services &nbsp;|&nbsp; seyi@ivesdigital.co</div>
+  </div>
+
+</div>
+
+<div class="footer">
+  Wolevo Ltd &nbsp;×&nbsp; Ives Digital Services &nbsp;|&nbsp; Week 2 Research Snapshot &nbsp;|&nbsp; 15 May 2026 &nbsp;|&nbsp; Confidential — Not for External Distribution
+</div>
+
+</body>
+</html>
